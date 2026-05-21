@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Modern To-Do App</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+    <div class="bg-animation"></div>
+
+    <div class="circles">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+    
+    <div class="container">
+
+        <h1>
+            📝 My To-Do App
+        </h1>
+
+
+        <div class="input-box">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task..."
+            >
+
+            <button onclick="addTask()">
+                Add
+            </button>
+
+        </div>
+
+
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search task..."
+            onkeyup="searchTask()"
+        >
+
+
+
+        <div class="filters">
+
+            <button
+                onclick="filterTasks('all')"
+            >
+                All
+            </button>
+
+            <button
+                onclick="filterTasks('completed')"
+            >
+                Completed
+            </button>
+
+            <button
+                onclick="filterTasks('pending')"
+            >
+                Pending
+            </button>
+
+            <button
+                onclick="toggleDarkMode()"
+            >
+                🌙 Dark Mode
+            </button>
+
+        </div>
+
+
+
+        <h3 id="counter">
+            Total Tasks: 0
+        </h3>
+
+
+
+        <ul id="taskList"></ul>
+
+
+
+        <div class="shortcut-box">
+
+            <p>⌨️ Shortcuts</p>
+
+            <p>Enter → Add Task</p>
+
+            <p>Ctrl + D → Dark Mode</p>
+
+            <p>Ctrl + F → Search</p>
+
+            <p>Esc → Clear Input</p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
